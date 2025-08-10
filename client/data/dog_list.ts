@@ -1,4 +1,4 @@
-import { type Dog, Personalità, GoodWith } from "../shared/types"
+import { type Dog, Personalità, GoodWith } from "../../shared/types"
 
 export const featuredDogs: Dog[] = [
   {
@@ -43,7 +43,11 @@ export const featuredDogs: Dog[] = [
       "https://images.unsplash.com/photo-1605568427561-40dd23c2acea?auto=format&fit=crop&w=500&q=80",
     description:
       "Bella è una cagnolina protettiva e leale, ideale per chi cerca un compagno fedele.",
-    personality: ["Protettiva", "Leale", "Attiva"],
+    personality: [Personalità.Protettiva, Personalità.Affettuosa, Personalità.Intelligente],
+    gender: "femmina",
+    isVaccinated: true,
+    isSterilized: true,
+    goodWith: [GoodWith.Anziani, GoodWith.AdultiEsperti, GoodWith.PersoneAttive],
   },
   {
     id: "4",
@@ -55,6 +59,10 @@ export const featuredDogs: Dog[] = [
       "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=500&q=80",
     description:
       "Charlie è un cucciolo energico e curioso che ama esplorare e imparare cose nuove.",
-    personality: ["Energico", "Curioso", "Intelligente"],
+    personality: [Personalità.Diffidente, Personalità.Affettuosa, Personalità.Intelligente],
+    gender: "maschio",
+    isVaccinated: true,
+    isSterilized: true,
+    goodWith: [GoodWith.Bambini, GoodWith.AltriCani, GoodWith.Gatti],
   },
 ];

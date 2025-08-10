@@ -11,6 +11,10 @@ export enum Personalità {
   Affettuosa = "affettuosa",
   Intelligente = "intelligente",
   Diffidente = "diffidente",
+  Leale = "leale",
+
+  Protettivo = "protettivo",
+  Protettiva = "protettiva",
 }
 
 export enum GoodWith {

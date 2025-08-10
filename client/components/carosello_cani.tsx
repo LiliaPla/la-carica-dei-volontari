@@ -3,7 +3,7 @@ import { Badge } from "./ui/badge";
 import { Button } from "./ui/button";
 import { Card, CardContent } from "./ui/card";
 import { ArrowRight } from "lucide-react";
-import { featuredDogs } from "@/mock/dog_list";
+import { featuredDogs } from "../data/dog_list"
 
 export default function CaroselloCani() {
     return (
